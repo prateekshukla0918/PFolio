@@ -1,5 +1,7 @@
 # PRATEEK.EXE
 
+**[Explore the live studio](https://prateek-shukla-portfolio.vercel.app/)** · [Recruiter view](https://prateek-shukla-portfolio.vercel.app/recruiter) · [Download résumé](https://prateek-shukla-portfolio.vercel.app/Prateek-Shukla.pdf)
+
 Prateek Shukla’s interactive engineering studio and portfolio. Explore a Three.js workstation or open the lightweight recruiter view for case studies, achievements, skills and contact details.
 
 ![Nighttime engineering studio with interactive workstation](public/studio-preview.jpg)
@@ -65,4 +67,4 @@ The checks cover desktop interactions, keyboard navigation, theme persistence, d
 
 ## Deployment
 
-Vercel uses the repository root, Next.js preset, `npm ci` and `npm run build`. The production branch is `main`. Metadata and sitemap URLs use Vercel’s production domain automatically. To use a custom domain, set `NEXT_PUBLIC_SITE_URL` to the HTTPS origin before building. Keep credentials and local Vercel settings outside Git.
+Vercel uses the repository root, Next.js preset, `npm ci` and `npm run build`. The GitHub integration deploys pushes to `main` to production. Metadata and sitemap URLs use Vercel’s production domain automatically. To use a custom domain, set `NEXT_PUBLIC_SITE_URL` to the HTTPS origin before building. Keep credentials and local Vercel settings outside Git.
